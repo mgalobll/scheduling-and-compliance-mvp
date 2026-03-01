@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: scheduler-api
+Version: 0.1.0
+Summary: FastAPI backend for shift scheduling and compliance
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115.11
+Requires-Dist: httpx>=0.28.1
+Requires-Dist: psycopg[binary]>=3.2.6
+Requires-Dist: psycopg-pool>=3.2.6
+Requires-Dist: pydantic>=2.10.6
+Requires-Dist: pydantic-settings>=2.8.1
+Requires-Dist: PyJWT>=2.10.1
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: uvicorn>=0.34.0
+Provides-Extra: dev
+Requires-Dist: black>=25.1.0; extra == "dev"
+Requires-Dist: pytest>=8.3.5; extra == "dev"
+Requires-Dist: ruff>=0.9.10; extra == "dev"

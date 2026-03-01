@@ -1,0 +1,13 @@
+{
+  "name": "scheduling-and-compliance-mvp",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "packages/shared"
+  ],
+  "scripts": {
+    "lint": "npm run lint -w apps/web && npm run lint -w packages/shared",
+    "test": "npm run test -w apps/web"
+  }
+}
+
